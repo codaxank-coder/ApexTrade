@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-[#FFFFFF] font-sans;
+  }
+}
+
+@layer components {
+  .glow-button {
+    @apply bg-white text-black font-bold py-2 px-4 rounded-xl transition-all duration-300;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  }
+  
+  .glow-button:hover {
+    @apply bg-white scale-105;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+  }
+
+  .glow-button-indigo {
+    @apply bg-indigo-600 text-white font-bold py-2 px-4 rounded-xl transition-all duration-300;
+    box-shadow: 0 0 15px rgba(79, 70, 229, 0.4);
+  }
+
+  .glow-button-indigo:hover {
+    @apply bg-indigo-500 scale-105;
+    box-shadow: 0 0 25px rgba(79, 70, 229, 0.7);
+  }
+
+  .futuristic-card {
+    @apply bg-[#0D0D0D] border border-white/10 rounded-3xl p-6 transition-all duration-300;
+    backdrop-filter: blur(10px);
+  }
+
+  .futuristic-input {
+    @apply bg-white/5 border border-white/10 rounded-xl px-4 py-2 text-white outline-none focus:border-white/30 transition-all;
+  }
+
+  .markdown-body {
+    @apply space-y-4;
+  }
+  .markdown-body p {
+    @apply mb-2;
+  }
+  .markdown-body ul {
+    @apply list-disc list-inside space-y-1;
+  }
+  .markdown-body a {
+    @apply text-indigo-400 underline hover:text-indigo-300;
+  }
+  .markdown-body strong {
+    @apply text-white font-bold;
+  }
+}
